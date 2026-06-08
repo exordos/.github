@@ -10,7 +10,7 @@
   - `ecl_*`/`gcl_*` - Exordos Core Library, used as a prefix for our libraries' names
   - `eci_*`/`gci_*` - Exordos Core Image, used as a prefix for our images
 ## 🏗️ Core Components
-### [Exordos Core](https://github.com/exordos/genesis_core)
+### [Exordos Core](https://github.com/exordos/exordos_core)
 Main orchestrator of elements:
 - IAM
 - DNSaaS
