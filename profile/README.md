@@ -35,4 +35,6 @@ Main orchestrator of elements:
 
 ## 👥 About Us
 
-We are the **Exordos** project, a team focused on modern infrastructure and platform engineering. Our expertise lies in designing, implementing, and managing scalable, secure, and cost-effective cloud/on-prem environments.
+Exordos is a team building modern infrastructure and platform solutions. We help organizations create reliable, secure, and cost-efficient cloud and on-premise environments.
+
+Learn more about Exordos and try the product on our website: [Exordos Website](https://exordos.com)
