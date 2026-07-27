@@ -3,7 +3,7 @@
 > **Fully automated Infrastructure as a Service, on-prem and cloud-agnostic. We build orchestrators, SDS, SDN and other infra-related services.**
 
 ## 🚀 Our Roadmap
-- [View our roadmap](https://github.com/orgs/exordos/projects/1)
+- [View our roadmap](https://github.com/orgs/exordos/projects/4)
 
 ## 🔤 Naming Convention
   - `element` - distinct service which can provide some resources (for example, IAM, DNSaaS, DBaaS, Compute, Volume, etc.), usually named as `exordos_*`
