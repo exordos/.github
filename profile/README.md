@@ -1,40 +1,34 @@
-# Exordos (previously - Genesis Core)
+<h1 align="center">Exørdos</h1>
 
-> **Fully automated Infrastructure as a Service, on-prem and cloud-agnostic. We build orchestrators, SDS, SDN and other infra-related services.**
+<p align="center">
+  <strong>From bare metal to applications. Anywhere.</strong><br>
+  An open-source platform for managing infrastructure, services and applications across your own hardware, private clouds and third-party cloud providers.<br>
+  <strong>One declarative control plane for humans and AI agents.</strong>
+</p>
 
-## 🚀 Our Roadmap
-- [View our roadmap](https://github.com/orgs/exordos/projects/4)
+<p align="center">
+  <a href="https://exordos.github.io/exordos_core/usage/platform-overview.html">Overview</a> ·
+  <a href="https://exordos.github.io/exordos/#install">Install CLI</a> ·
+  <a href="https://exordos.github.io/exordos_core/app-developer-guide/app-guide.html">Deploy an&nbsp;app</a> ·
+  <a href="https://exordos.com/">Website</a>
+</p>
 
-## 🔤 Naming Convention
-  - `element` - distinct service which can provide some resources (for example, IAM, DNSaaS, DBaaS, Compute, Volume, etc.), usually named as `exordos_*`
-  - `ecl_*`/`gcl_*` - Exordos Core Library, used as a prefix for our libraries' names
-  - `eci_*`/`gci_*` - Exordos Core Image, used as a prefix for our images
-## 🏗️ Core Components
-### [Exordos Core](https://github.com/exordos/exordos_core)
-Main orchestrator of elements:
-- IAM
-- DNSaaS
-- IaaS
-- LBaaS
-- etc.
+<p align="center">
+  <img src="./architecture.svg" alt="Exordos Core manages infrastructure, data services and applications through the CLI, API and MCP. Multicloud management across on-premises environments, private clouds and third-party clouds is in development.">
+</p>
 
-### [Exordos - CLI and devtools](https://github.com/exordos/exordos)
-- Development tools for Genesis Core
-- Main usage: build images and manifests, backups, run stands
+- **Declarative infrastructure** — describe the resources you need in a manifest. Exordos Core provisions them and keeps them in sync with your definition.
+- **Hybrid & multicloud** *(in development)* — combine your own infrastructure with third-party clouds, connect private networks and manage resources through a single control plane.
+- **Application lifecycle** — build, deploy and operate applications alongside managed PostgreSQL databases and S3 storage.
+- **AI agents** — let agents manage resources through the [MCP server](https://exordos.github.io/exordos_core/usage/mcp.html) under the same access policies as API clients.
 
-## 🌐 PaaS Elements (Services)
+## Explore the projects
 
-### [Exordos DBaaS](https://github.com/exordos/exordos_db)
-- Database as a Service
+| Project | What you can do |
+| --- | --- |
+| [Exordos Core](https://github.com/exordos/exordos_core) | Manage virtual machines, networks, access policies and application lifecycles. |
+| [Exordos CLI](https://github.com/exordos/exordos) | Build images, bootstrap installations and automate backups. |
+| [Exordos DBaaS](https://github.com/exordos/exordos_db) | Provision and manage PostgreSQL databases. |
+| [Exordos S3](https://github.com/exordos/exordos_s3) | Create S3-compatible storage, buckets and access keys. |
 
-### [Exordos S3aaS](https://github.com/exordos/exordos_s3)
-- S3 as a Service
-
-### And more...
-- See our [repositories](https://github.com/exordos?tab=repositories)
-
-## 👥 About Us
-
-Exordos is a team building modern infrastructure and platform solutions. We help organizations create reliable, secure, and cost-efficient cloud and on-premise environments.
-
-Learn more about Exordos and try the product on our website: [Exordos Website](https://exordos.com)
+[Browse all repositories →](https://github.com/orgs/exordos/repositories)
